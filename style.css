@@ -1,0 +1,36 @@
+#t1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 5px;
+    margin-top: 0%;
+    background-color: aquamarine;
+    color: #0e0e0e;
+}
+
+#int {
+    padding: 8px;
+    width: 200px;
+}
+
+button {
+    padding: 8px;
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    margin-top: 10px;
+    background: lightgray;
+    padding: 8px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
